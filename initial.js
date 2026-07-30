@@ -22,7 +22,7 @@ const initializedbAndServer = async()=> {
     try {
         db = await open({
             filename : dbpath,
-            driver: sqlite3.Database,
+            driver: sqlite3,
         })
 
 
