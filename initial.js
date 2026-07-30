@@ -1,7 +1,9 @@
 const express = require("express")
 const path = require("path")
 const {open} = require("sqlite")
-const sqlite3 = require("sqlite3")
+
+const sqlite3 = require('better-sqlite3');
+
 const fs = require("fs")
 
 const app = express() 
